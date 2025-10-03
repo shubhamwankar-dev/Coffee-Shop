@@ -1,0 +1,154 @@
+/* color:#622129
+    color: #f79519 */
+
+* {
+  margin: 0;
+  padding: 0;
+  font-size: 62.5%;
+}
+
+body {
+  font-family: sans-serif;
+  width: 120rem;
+  margin: 10rem auto;
+  color: #fff;
+  background-color: #000;
+}
+
+.container {
+  height: 50rem;
+  background: linear-gradient(to right bottom, #3d0c02, rgb(153, 51, 0));
+  /* background-color: #3d0c02; */
+  padding: 2rem 6.4rem 16rem 6.4rem;
+  border-radius: 1.2rem;
+
+  box-shadow: 0 0 30px 10px rgba(153, 51, 0, 1);
+}
+
+header {
+  margin-bottom: 3rem;
+}
+
+.navigation-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-items {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-items a {
+  font-size: 3rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 4vw;
+}
+
+.logo p {
+  font-size: 3rem;
+  margin-bottom: 0;
+  margin-top: 1.2rem;
+}
+
+a {
+  text-decoration: none;
+  font-size: 2rem;
+  color: #fff;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  justify-items: space-around;
+  column-gap: 5rem;
+}
+
+.text-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+
+  padding: 3.6rem;
+  box-shadow: 0 0 30px 10px rgba(153, 51, 0, 1);
+  border-radius: 50px;
+}
+
+.image-box img {
+  width: 35vw;
+}
+
+h1 {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-weight: 900;
+  font-size: 3rem;
+  color: #f79519;
+  margin-bottom: -0.5rem;
+}
+
+h3 {
+  font-size: 3.6rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-size: 2rem;
+  line-height: 1.4;
+  margin-bottom: 3.6rem;
+}
+
+.btn-box {
+  display: flex;
+  gap: 2.4rem;
+}
+
+.btn {
+  text-decoration: none;
+
+  font-size: 1.8rem;
+  padding: 1rem 2rem;
+  color: #000;
+  border-radius: 100px;
+}
+
+.order {
+  background-color: #f79519;
+  animation: jump 1s infinite;
+}
+
+@keyframes jump {
+  0% {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.order:hover {
+  background-color: #f79560;
+}
+
+.contact {
+  background-color: #622129;
+  color: antiquewhite;
+  border: 1px solid #fff;
+}
